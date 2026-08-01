@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ITI Student Portal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <!--=================== Navbar ===================-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a href="#" class="navbar-brand fw-bold">ITI Student Portal</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#schedule">Schedule</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#assignments">Assignments</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#grades">Grades</a>
+                    </li>
+                    <!--Bonus: Dropdown menu in Navbar-->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">More</a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="#announcements">Announcements</a></li>
+                            <li><a class="dropdown-item" href="#contact">Contact</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <!--Search Box-->
+                <form class="d-flex me-3 mt-2 mt-lg-0">
+                    <input class="form-control" type="search" placeholder="Search...">
+                </form>
+
+                <!--Login Button-->
+                <button class="btn btn-outline-light" type="button">Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <!--=================== Hero Section ===================-->
+    <div class="bg-primary text-white text-center py-5" id="home">
+        <div class="container py-4">
+            <h1 class="display-5 fw-bold">Welcome Back, Aya Mohamed 👋</h1>
+            <p class="lead">Track your courses, schedule, assignments and grades all in one place.</p>
+            <a href="#courses" class="btn btn-light btn-lg me-2">View Courses</a>
+            <a href="#schedule" class="btn btn-outline-light btn-lg">View Schedule</a>
+        </div>
+    </div>
+
+    <!--=================== Student Profile ===================-->
+    <div class="container mt-5">
+        <div class="card shadow">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-2 text-center mb-3 mb-md-0">
+                        <img src="https://placehold.co/150x150" class="rounded-circle img-fluid" alt="Student Photo">
+                    </div>
+                    <div class="col-md-10">
+                        <h4 class="card-title mb-1">Aya Mohamed</h4>
+                        <p class="text-muted mb-2">Front-End Web Development Track</p>
+                        <div class="row">
+                            <div class="col-sm-6">
+                                <p class="mb-1"><strong>Intake:</strong> 45</p>
+                                <p class="mb-1"><strong>Branch:</strong> Alexandria</p>
+                                <p class="mb-1"><strong>Student ID:</strong> ITI-2026-0123</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p class="mb-1"><strong>Email:</strong> aya.mohamed@example.com</p>
+                                <p class="mb-1"><strong>Phone:</strong> 010xxxxxxxx</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--=================== Dashboard Statistics ===================-->
+    <div class="container mt-5">
+        <div class="row g-4">
+            <div class="col-6 col-md-3">
+                <div class="card text-white bg-primary shadow rounded-3 text-center py-3">
+                    <div class="card-body">
+                        <h2>8</h2>
+                        <p class="mb-0">Courses</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card text-white bg-success shadow rounded-3 text-center py-3">
+                    <div class="card-body">
+                        <h2>12</h2>
+                        <p class="mb-0">Assignments</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card text-white bg-warning shadow rounded-3 text-center py-3">
+                    <div class="card-body">
+                        <h2>3.8</h2>
+                        <p class="mb-0">GPA</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card text-white bg-danger shadow rounded-3 text-center py-3">
+                    <div class="card-body">
+                        <h2>95%</h2>
+                        <p class="mb-0">Attendance</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--=================== Current Courses ===================-->
+    <div class="container mt-5" id="courses">
+        <h2 class="mb-4">Current Courses</h2>
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://placehold.co/400x200" class="card-img-top" alt="HTML5 Course">
+                    <div class="card-body">
+                        <h5 class="card-title">HTML5 & CSS3</h5>
+                        <p class="card-text mb-1">Instructor: Mohamed Reda</p>
+                        <p class="card-text mb-1">Duration: 4 Weeks</p>
+                        <p class="card-text mb-1">Level: Beginner</p>
+                        <span class="badge bg-success mb-2">In Progress</span><br>
+                        <button class="btn btn-primary btn-sm">View Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://placehold.co/400x200" class="card-img-top" alt="Bootstrap Course">
+                    <div class="card-body">
+                        <h5 class="card-title">Bootstrap 5</h5>
+                        <p class="card-text mb-1">Instructor: Sara Ahmed</p>
+                        <p class="card-text mb-1">Duration: 3 Weeks</p>
+                        <p class="card-text mb-1">Level: Beginner</p>
+                        <span class="badge bg-success mb-2">In Progress</span><br>
+                        <button class="btn btn-primary btn-sm">View Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://placehold.co/400x200" class="card-img-top" alt="JavaScript Course">
+                    <div class="card-body">
+                        <h5 class="card-title">JavaScript Fundamentals</h5>
+                        <p class="card-text mb-1">Instructor: Omar Khaled</p>
+                        <p class="card-text mb-1">Duration: 5 Weeks</p>
+                        <p class="card-text mb-1">Level: Intermediate</p>
+                        <span class="badge bg-warning mb-2">Upcoming</span><br>
+                        <button class="btn btn-primary btn-sm">View Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://placehold.co/400x200" class="card-img-top" alt="Git Course">
+                    <div class="card-body">
+                        <h5 class="card-title">Git & GitHub</h5>
+                        <p class="card-text mb-1">Instructor: Nour Hassan</p>
+                        <p class="card-text mb-1">Duration: 2 Weeks</p>
+                        <p class="card-text mb-1">Level: Beginner</p>
+                        <span class="badge bg-secondary mb-2">Completed</span><br>
+                        <button class="btn btn-primary btn-sm">View Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://placehold.co/400x200" class="card-img-top" alt="React Course">
+                    <div class="card-body">
+                        <h5 class="card-title">React JS</h5>
+                        <p class="card-text mb-1">Instructor: Mona Adel</p>
+                        <p class="card-text mb-1">Duration: 6 Weeks</p>
+                        <p class="card-text mb-1">Level: Advanced</p>
+                        <span class="badge bg-warning mb-2">Upcoming</span><br>
+                        <button class="btn btn-primary btn-sm">View Details</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://placehold.co/400x200" class="card-img-top" alt="Cyber Security Course">
+                    <div class="card-body">
+                        <h5 class="card-title">Cyber Security Basics</h5>
+                        <p class="card-text mb-1">Instructor: Khaled Fathy</p>
+                        <p class="card-text mb-1">Duration: 4 Weeks</p>
+                        <p class="card-text mb-1">Level: Beginner</p>
+                        <span class="badge bg-success mb-2">In Progress</span><br>
+                        <button class="btn btn-primary btn-sm">View Details</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!--=================== Weekly Schedule ===================-->
+    <div class="container mt-5" id="schedule">
+        <h2 class="mb-4">Weekly Schedule</h2>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Day</th>
+                        <th>Time</th>
+                        <th>Subject</th>
+                        <th>Instructor</th>
+                        <th>Room</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Saturday</td>
+                        <td>9:00 AM - 12:00 PM</td>
+                        <td>HTML5 & CSS3</td>
+                        <td>Mohamed Reda</td>
+                        <td>Lab 1</td>
+                    </tr>
+                    <tr>
+                        <td>Sunday</td>
+                        <td>9:00 AM - 12:00 PM</td>
+                        <td>Bootstrap 5</td>
+                        <td>Sara Ahmed</td>
+                        <td>Lab 2</td>
+                    </tr>
+                    <tr>
+                        <td>Monday</td>
+                        <td>1:00 PM - 4:00 PM</td>
+                        <td>JavaScript Fundamentals</td>
+                        <td>Omar Khaled</td>
+                        <td>Lab 1</td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>9:00 AM - 11:00 AM</td>
+                        <td>Git & GitHub</td>
+                        <td>Nour Hassan</td>
+                        <td>Lab 3</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>1:00 PM - 4:00 PM</td>
+                        <td>Cyber Security Basics</td>
+                        <td>Khaled Fathy</td>
+                        <td>Lab 2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!--=================== Assignments ===================-->
+    <div class="container mt-5" id="assignments">
+        <h2 class="mb-4">Assignments</h2>
+        <ul class="list-group">
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                <div>
+                    <strong>Bootstrap Portfolio Page</strong><br>
+                    <small class="text-muted">Due Date: 3/8/2026</small>
+                </div>
+                <span class="badge bg-warning">Pending</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                <div>
+                    <strong>JavaScript Quiz App</strong><br>
+                    <small class="text-muted">Due Date: 28/7/2026</small>
+                </div>
+                <span class="badge bg-danger">Overdue</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                <div>
+                    <strong>Git Repository Setup</strong><br>
+                    <small class="text-muted">Due Date: 20/7/2026</small>
+                </div>
+                <span class="badge bg-success">Submitted</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                <div>
+                    <strong>CV Webpage</strong><br>
+                    <small class="text-muted">Due Date: 15/7/2026</small>
+                </div>
+                <span class="badge bg-success">Submitted</span>
+            </li>
+        </ul>
+    </div>
+
+    <!--=================== Grades ===================-->
+    <div class="container mt-5" id="grades">
+        <h2 class="mb-4">Grades</h2>
+        <div class="table-responsive">
+            <table class="table table-bordered text-center">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Subject</th>
+                        <th>Midterm</th>
+                        <th>Final</th>
+                        <th>Total</th>
+                        <th>Grade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML5 & CSS3</td>
+                        <td>18/20</td>
+                        <td>75/80</td>
+                        <td>93/100</td>
+                        <td><span class="badge bg-success">A</span></td>
+                    </tr>
+                    <tr>
+                        <td>Bootstrap 5</td>
+                        <td>17/20</td>
+                        <td>70/80</td>
+                        <td>87/100</td>
+                        <td><span class="badge bg-primary">B+</span></td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript Fundamentals</td>
+                        <td>15/20</td>
+                        <td>60/80</td>
+                        <td>75/100</td>
+                        <td><span class="badge bg-warning">B</span></td>
+                    </tr>
+                    <tr>
+                        <td>Git & GitHub</td>
+                        <td>19/20</td>
+                        <td>78/80</td>
+                        <td>97/100</td>
+                        <td><span class="badge bg-success">A+</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!--=================== Announcements ===================-->
+    <div class="container mt-5" id="announcements">
+        <h2 class="mb-4">Announcements</h2>
+
+        <!--Bonus: Alert for important announcement-->
+        <div class="alert alert-warning alert-dismissible fade show" role="alert">
+            <strong>Reminder:</strong> Midterm exams start next week. Please check your schedule.
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">New Course Added: React JS</h5>
+                        <p class="card-text">A new React JS track has been added to the schedule starting next month.</p>
+                        <p class="text-muted small">10/7/2026</p>
+                        <button class="btn btn-outline-primary btn-sm">Read More</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Holiday Announcement</h5>
+                        <p class="card-text">The center will be closed on 6/8/2026 for the national holiday.</p>
+                        <p class="text-muted small">5/7/2026</p>
+                        <button class="btn btn-outline-primary btn-sm">Read More</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Career Fair</h5>
+                        <p class="card-text">Don't miss the upcoming career fair with top companies on campus.</p>
+                        <p class="text-muted small">1/7/2026</p>
+                        <button class="btn btn-outline-primary btn-sm">Read More</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">Lab Maintenance</h5>
+                        <p class="card-text">Lab 2 will be under maintenance this Thursday from 9 AM to 12 PM.</p>
+                        <p class="text-muted small">28/6/2026</p>
+                        <button class="btn btn-outline-primary btn-sm">Read More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--Bonus: Pagination for announcements-->
+        <nav class="mt-4">
+            <ul class="pagination justify-content-center">
+                <li class="page-item disabled"><a class="page-link" href="#">Previous</a></li>
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">Next</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!--=================== Bonus: Progress Bars for course completion ===================-->
+    <div class="container mt-5">
+        <h2 class="mb-4">Course Completion</h2>
+        <p class="mb-1">HTML5 & CSS3</p>
+        <div class="progress mb-3">
+            <div class="progress-bar bg-success" style="width: 100%">100%</div>
+        </div>
+        <p class="mb-1">Bootstrap 5</p>
+        <div class="progress mb-3">
+            <div class="progress-bar bg-info" style="width: 70%">70%</div>
+        </div>
+        <p class="mb-1">JavaScript Fundamentals</p>
+        <div class="progress mb-3">
+            <div class="progress-bar bg-warning" style="width: 40%">40%</div>
+        </div>
+    </div>
+
+    <!--=================== Bonus: Accordion for FAQ ===================-->
+    <div class="container mt-5">
+        <h2 class="mb-4">FAQ</h2>
+        <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                        How can I check my attendance?
+                    </button>
+                </h2>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        You can check your attendance percentage in the Dashboard Statistics section above.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faq2">
+                        How do I submit an assignment?
+                    </button>
+                </h2>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Go to the Assignments section and click on the assignment you want to submit.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#faq3">
+                        Who do I contact for technical issues?
+                    </button>
+                </h2>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        You can reach out through the Contact Instructor form at the bottom of this page.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--=================== Contact Instructor ===================-->
+    <div class="container mt-5 mb-5" id="contact">
+        <h2 class="mb-4">Contact Instructor</h2>
+        <form id="contactForm">
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-control" placeholder="Enter your full name">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Email</label>
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="username">
+                        <span class="input-group-text">@gmail.com</span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Subject</label>
+                    <input type="text" class="form-control" placeholder="Enter subject">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Select Course</label>
+                    <select class="form-select">
+                        <option>HTML5 & CSS3</option>
+                        <option>Bootstrap 5</option>
+                        <option>JavaScript Fundamentals</option>
+                        <option>Git & GitHub</option>
+                    </select>
+                </div>
+                <div class="col-12">
+                    <label class="form-label">Message</label>
+                    <textarea class="form-control" rows="4" placeholder="Write your message here"></textarea>
+                </div>
+                <div class="col-12">
+                    <label class="form-label">Attachment</label>
+                    <input type="file" class="form-control">
+                </div>
+                <div class="col-12">
+                    <!--Bonus: button triggers Toast on submit-->
+                    <button type="button" class="btn btn-success" onclick="showToast()">Submit</button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <!--Bonus: Toast notification after form submission-->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="submitToast" class="toast" role="alert">
+            <div class="toast-header">
+                <strong class="me-auto">Student Portal</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body">
+                Your message has been sent to the instructor successfully.
+            </div>
+        </div>
+    </div>
+
+    <!--Bonus: Modal for Student Details-->
+    <div class="container mb-5 text-center">
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#studentModal">
+            View Full Student Details
+        </button>
+    </div>
+
+    <div class="modal fade" id="studentModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Student Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>Name:</strong> Aya Mohamed</p>
+                    <p><strong>Track:</strong> Front-End Web Development</p>
+                    <p><strong>Intake:</strong> 45</p>
+                    <p><strong>Branch:</strong> Alexandria</p>
+                    <p><strong>Student ID:</strong> ITI-2026-0123</p>
+                    <p><strong>Email:</strong> aya.mohamed@example.com</p>
+                    <p><strong>Phone:</strong> 010xxxxxxxx</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--=================== Footer ===================-->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-2">&copy; 2026 ITI Student Portal. All Rights Reserved.</p>
+            <a href="#" class="text-white me-3">Facebook</a>
+            <a href="#" class="text-white me-3">LinkedIn</a>
+            <a href="#" class="text-white me-3">GitHub</a>
+            <a href="#" class="text-white">Email</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    
+   <script src="script.js"></script>
+
+</body>
+
+</html>
